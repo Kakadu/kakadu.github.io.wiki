@@ -6,3 +6,5 @@
 
 3) OCaml source -> Scala source 
 https://sympa.inria.fr/sympa/arc/caml-list/2016-08/msg00001.html
+
+4) OCaml reactive programming in TRIK
