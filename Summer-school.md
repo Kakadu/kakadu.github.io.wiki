@@ -10,6 +10,7 @@ linear logic, linear lambda calculus
 
 [ON  THE  RELATION  OF  INTERACTION  SEMANTICS  TO CONTINUATIONS  AND  DEFUNCTIONALIZATION](http://arxiv.org/pdf/1410.4980v2.pdf) by ULRICH SCHOPP
 
+[Coherent Minimisation: Towards efficient tamper-proof compilation](https://arxiv.org/pdf/1212.3878.pdf)
 ### Challenges
 
 * something for event systems
