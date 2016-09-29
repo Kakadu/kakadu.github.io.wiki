@@ -40,3 +40,6 @@ https://en.wikipedia.org/wiki/The_Magicians_(U.S._TV_series)
 https://geektimes.ru/post/274234/
 
 http://rujournalist.livejournal.com/381085.html
+
+
+https://lwn.net/newaccount
