@@ -1,8 +1,12 @@
-** stuff
+** Rust
+
+https://hackernoon.com/why-im-dropping-rust-fd1c32986c88#.lvnf105hy
 
 *** gamedev stuff
 
 [ Мультиплеер в быстрых играх ](https://habrahabr.ru/post/303006/)
+
+** stuff
 
 http://pikabu.ru/story/quot1q84quot_kharuki_murakami_knizhnaya_polka_3076382
 
