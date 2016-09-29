@@ -41,5 +41,6 @@ https://geektimes.ru/post/274234/
 
 http://rujournalist.livejournal.com/381085.html
 
+http://www.hr-portal.ru/pages/hu/logika.php
 
 https://lwn.net/newaccount
