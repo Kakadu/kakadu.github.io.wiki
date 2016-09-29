@@ -1,3 +1,20 @@
+** books 
+
+http://easyelectronics.ru/avr-uchebnyj-kurs-podklyuchenie-k-avr-lcd-displeya-hd44780.html
+
+http://easyelectronics.ru/files/Book/digital-design-and-computer-architecture-russian-translation.pdf
+
+** types 
+
+http://goto.ucsd.edu/~rjhala/liquid/abstract_refinement_types.pdf
+http://www.pllab.riec.tohoku.ac.jp/smlsharp/docs/3.0/en/Ch9.S1.xhtml
+
+** papers
+
+https://hal.inria.fr/
+
+https://hal.inria.fr/hal-00938018
+
 ** OCaml ideas
 
 http://gallium.inria.fr/~scherer/description_projets_ocaml.html
@@ -19,3 +36,7 @@ http://pikabu.ru/story/quot1q84quot_kharuki_murakami_knizhnaya_polka_3076382
 http://pikabu.ru/story/mnenie_ob_atomnoy_bombardirovke_khirosimyi_i_nagasaki_otnoshenie_yapontsev_k_atomnoy_bombardirovke_3555953
 
 https://en.wikipedia.org/wiki/The_Magicians_(U.S._TV_series)
+
+https://geektimes.ru/post/274234/
+
+http://rujournalist.livejournal.com/381085.html
