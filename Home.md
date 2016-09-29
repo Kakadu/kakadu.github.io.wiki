@@ -1,3 +1,9 @@
+** OCaml ideas
+
+http://gallium.inria.fr/~scherer/description_projets_ocaml.html
+
+https://lite3.framapad.org/p/p5xzBUM4Ii
+
 ** Rust
 
 https://hackernoon.com/why-im-dropping-rust-fd1c32986c88#.lvnf105hy
