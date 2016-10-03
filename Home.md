@@ -7,7 +7,10 @@ http://easyelectronics.ru/files/Book/digital-design-and-computer-architecture-ru
 ** types 
 
 http://goto.ucsd.edu/~rjhala/liquid/abstract_refinement_types.pdf
+
 http://www.pllab.riec.tohoku.ac.jp/smlsharp/docs/3.0/en/Ch9.S1.xhtml
+
+https://s.dou.ua/storage-files/KjDLw.png
 
 ** papers
 
@@ -31,6 +34,10 @@ https://hackernoon.com/why-im-dropping-rust-fd1c32986c88#.lvnf105hy
 
 ** stuff
 
+https://www.reddit.com/r/programming/comments/2xj9ku/memory_management_myths_in_apple_circles/cp0nzt9
+
+http://prosecco.gforge.inria.fr/personal/hritcu/dyn/coind/CoindSem.html#red1_tomega
+
 http://pikabu.ru/story/quot1q84quot_kharuki_murakami_knizhnaya_polka_3076382
 
 http://pikabu.ru/story/mnenie_ob_atomnoy_bombardirovke_khirosimyi_i_nagasaki_otnoshenie_yapontsev_k_atomnoy_bombardirovke_3555953
@@ -44,3 +51,12 @@ http://rujournalist.livejournal.com/381085.html
 http://www.hr-portal.ru/pages/hu/logika.php
 
 https://lwn.net/newaccount
+
+** Публицистика **
+
+http://scinquisitor.livejournal.com/42801.html
+
+http://nandzed.livejournal.com/4912346.html
+
+https://33.media.tumblr.com/tumblr_m2wzg2TmEg1qivdpl.gif
+
