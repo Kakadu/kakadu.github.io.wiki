@@ -18,6 +18,8 @@ https://hal.inria.fr/
 
 https://hal.inria.fr/hal-00938018
 
+[ Non-Linear Pattern-Matching against Unfree Data Types with Lexical Scoping](https://arxiv.org/pdf/1407.0729v6.pdf)
+
 ** OCaml ideas
 
 http://gallium.inria.fr/~scherer/description_projets_ocaml.html
