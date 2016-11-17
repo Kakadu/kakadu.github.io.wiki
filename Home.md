@@ -1,3 +1,7 @@
+** сувениры
+
+http://myuselessbox.ru/products/18290706
+
 ** books 
 
 http://easyelectronics.ru/avr-uchebnyj-kurs-podklyuchenie-k-avr-lcd-displeya-hd44780.html
@@ -13,6 +17,8 @@ http://www.pllab.riec.tohoku.ac.jp/smlsharp/docs/3.0/en/Ch9.S1.xhtml
 https://s.dou.ua/storage-files/KjDLw.png
 
 ** papers
+
+https://tel.archives-ouvertes.fr/tel-00357708/document
 
 https://hal.inria.fr/
 
