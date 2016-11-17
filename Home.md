@@ -30,7 +30,9 @@ https://hackernoon.com/why-im-dropping-rust-fd1c32986c88#.lvnf105hy
 
 *** gamedev stuff
 
+https://habrahabr.ru/post/276457/
 
+https://habrahabr.ru/post/204782/
 
 [ Мультиплеер в быстрых играх ](https://habrahabr.ru/post/303006/)
 
