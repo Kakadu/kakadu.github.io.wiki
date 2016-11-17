@@ -30,6 +30,8 @@ https://hackernoon.com/why-im-dropping-rust-fd1c32986c88#.lvnf105hy
 
 *** gamedev stuff
 
+
+
 [ Мультиплеер в быстрых играх ](https://habrahabr.ru/post/303006/)
 
 ** stuff
@@ -59,4 +61,8 @@ http://scinquisitor.livejournal.com/42801.html
 http://nandzed.livejournal.com/4912346.html
 
 https://33.media.tumblr.com/tumblr_m2wzg2TmEg1qivdpl.gif
+
+** Экранчик **
+
+https://habrahabr.ru/post/206148/
 
